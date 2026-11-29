@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Portafolio | Andres Ceballos</title>
+
+  <style>
+    :root {
+      --bg: #0d1117;
+      --card: #161b22;
+      --border: #30363d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #58a6ff;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem;
+    }
+
+    header { margin-bottom: 3rem; }
+
+    h1 { font-size: 2.4rem; margin-bottom: 0.5rem; }
+
+    .subtitle { color: var(--accent); font-size: 1.1rem; font-weight: 600; margin-bottom: 1rem; }
+
+    .bio { color: var(--muted); max-width: 650px; }
+
+    h2 { font-size: 1.4rem; margin: 2.5rem 0 1rem; border-bottom: 1px solid var(--border); padding-bottom: 0.5rem; }
+
+    .skills { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+
+    .badge {
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 0.35rem 0.8rem;
+      border-radius: 999px;
+      font-size: 0.9rem;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.2rem;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.3rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card h3 { margin-bottom: 0.5rem; color: var(--text); }
+
+    .card p { color: var(--muted); font-size: 0.95rem; margin-bottom: 1rem; }
+
+    .card a { color: var(--accent); text-decoration: none; font-weight: 600; font-size: 0.9rem; }
+
+    .card a:hover { text-decoration: underline; }
+
+    footer { margin-top: 4rem; color: var(--muted); font-size: 0.9rem; display: flex; gap: 1.5rem; }
+
+    footer a { color: var(--accent); text-decoration: none; }
+    
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Andrés Ceballos</h1>
+    <p class="subtitle">Desarrollador de Software</p>
+    <p class="bio">
+      Construyo aplicaciones web, herramientas de automatización y soluciones de software enfocadas en rendimiento y código limpio.
+    </p>
+  </header>
+
+  <section>
+    <h2>Tecnologías</h2>
+    <div class="skills">
+      <span class="badge">HTML5</span>
+      <span class="badge">CSS3</span>
+      <span class="badge">JavaScript</span>
+      <span class="badge">Python</span>
+      <span class="badge">Java</span>
+      <span class="badge">Git y GitHub</span>
+      <span class="badge">Linux</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Proyectos destacados</h2>
+    <div class="projects">
+      <article class="card">
+        <div>
+          <h3>Nombre del Proyecto 1</h3>
+          <p>Descripción breve de lo que hace el proyecto, el problema que resuelve y las tecnologías utilizadas.</p>
+        </div>
+        <a href="https://github.com/l-Andrés-Ceballo-l/proyecto-1" target="_blank">Ver código en GitHub →</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <h3>Nombre del Proyecto 2</h3>
+          <p>Descripción breve de la arquitectura, funcionalidades principales y resultados obtenidos.</p>
+        </div>
+        <a href="https://github.com/l-Andrés-Ceballo-l/proyecto-2" target="_blank">Ver código en GitHub →</a>
+      </article>
+    </div>
+  </section>
+
+  <footer>
+    <a href="https://github.com/l-Andrés-Ceballo-l" target="_blank">GitHub</a>
+    <a href="https://linkedin.com/in/l-Andrés-Ceballo-l" target="_blank">LinkedIn</a>
+    <a href="mailto:tu-correo@ejemplo.com">Contacto</a>
+  </footer>
+
+</body>
+</html>
